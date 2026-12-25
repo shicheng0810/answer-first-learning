@@ -1,0 +1,79 @@
+{
+  "package": "DOT_Muse_Manual_Adapter",
+  "adapter_version": "0.1",
+  "upstream_versions": {
+    "general": "2.0",
+    "language": "L1.0",
+    "continuity": "B0.2"
+  },
+  "mode": "manual_state_snapshot",
+  "manifest_scope": "scrubbed optional reference files; excludes this manifest",
+  "runtime_complete": false,
+  "files": [
+    {
+      "path": "COACH_PROTOCOL.md",
+      "bytes": 12479,
+      "sha256": "bd2ca90d9537d6b0434314357e5d8e8d49d374a2eaf5482a00fdd30850ab84c6"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 2580,
+      "sha256": "e184f6b41b5b7a825b1d40ca2470b79cc36eb0e7e45473058ae404ed31719d33"
+    },
+    {
+      "path": "TOOLS_使用说明.md",
+      "bytes": 10750,
+      "sha256": "929952398b1264846e900154408a8807189dfb30c6e2fdb3c849ba226a06f3c1"
+    },
+    {
+      "path": "bin/dot",
+      "bytes": 760,
+      "sha256": "550220fe1896fe2ec47e1bf4310ce017415f570a062f01909b5790ddfe08b27f"
+    },
+    {
+      "path": "kb/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "path/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "path/drafts/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "practice/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "practice/pending/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "practice/ready/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qbank/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "qbank/questions/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "srs/.keep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
